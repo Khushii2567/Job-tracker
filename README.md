@@ -67,7 +67,7 @@ The app is built with responsive design using Tailwind CSS breakpoints.
 
 ## 📦 Deployment
 
-Build the application for production: 
+Build the application for production: https://trackmyjob.netlify.app/
 
 ## 🙏 Acknowledgments
 - Powered by React and Vite
